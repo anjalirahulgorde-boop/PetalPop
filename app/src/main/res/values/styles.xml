@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.PetalPop" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/meadow_bg</item>
+        <item name="android:statusBarColor">@color/meadow_bg</item>
+        <item name="android:navigationBarColor">@color/meadow_bg</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+    </style>
+</resources>
